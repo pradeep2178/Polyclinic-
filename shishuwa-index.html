@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- ═══ सम्पादन गर्नुहोस्: गुगलमा देखिने शीर्षक र विवरण ═══ -->
+<title>शिशुवा पोलिक्लिनिक — पोखरा–३०, शिशुवा | सबैका लागि स्वास्थ्य सेवा</title>
+<meta name="description" content="शिशुवा पोलिक्लिनिक, पोखरा–३०। जनरल फिजिसियन, बाल रोग विशेषज्ञ र स्त्री तथा प्रसूति रोग विशेषज्ञ। बिहान ७ देखि बेलुका ८ बजेसम्म खुला। फोन: 061-564384">
+<meta property="og:title" content="शिशुवा पोलिक्लिनिक — सबैका लागि स्वास्थ्य सेवा">
+<meta property="og:description" content="पोखरा–३०, शिशुवा। बिहान ७ देखि बेलुका ८ बजेसम्म। फोन: 061-564384">
+<meta property="og:locale" content="ne_NP">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi:ital@0;1&family=Mukta:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --ink:#10231C;
+  --ink-2:#1C3B30;
+  --paper:#F1F4EE;
+  --card:#FFFFFF;
+  --line:#D6DED1;
+  --sage:#CBD8C7;
+  --marigold:#C1740A;        /* सयपत्री */
+  --marigold-soft:#F8EAD3;
+  --muted:#5C6E64;
+  --display:"Tiro Devanagari Hindi",Georgia,serif;
+  --body:"Mukta",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,monospace;
+  --wrap:1080px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:var(--body);font-size:18px;line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 22px}
+
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.35;margin:0}
+h1{font-size:clamp(2rem,5.6vw,3.4rem)}
+h2{font-size:clamp(1.5rem,3.4vw,2.1rem)}
+h3{font-size:1.12rem;font-family:var(--body);font-weight:600;line-height:1.5}
+.eyebrow{
+  font-family:var(--body);font-size:.8rem;letter-spacing:.1em;
+  color:var(--muted);margin:0 0 12px;font-weight:600
+}
+.lede{font-size:1.05rem;color:var(--muted);max-width:58ch;line-height:1.85}
+
+.top{position:sticky;top:0;z-index:40;background:var(--ink);color:var(--paper);border-bottom:1px solid rgba(255,255,255,.12)}
+.top .wrap{display:flex;align-items:center;gap:18px;min-height:66px}
+.mark{font-family:var(--display);font-size:1.24rem;text-decoration:none;margin-right:auto;line-height:1.25}
+.mark span{color:var(--sage);font-family:var(--body);font-size:.72rem;letter-spacing:.08em;display:block;font-weight:500}
+.navlinks{display:flex;gap:22px}
+.navlinks a{font-size:.95rem;text-decoration:none;opacity:.85}
+.navlinks a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
+.tel{font-family:var(--mono);font-size:.95rem;text-decoration:none;white-space:nowrap}
+.btn{
+  display:inline-block;background:var(--marigold);color:#2A1A02;border:0;
+  padding:10px 20px;border-radius:2px;font-family:var(--body);font-weight:600;font-size:.96rem;
+  text-decoration:none;cursor:pointer;transition:background .15s
+}
+.btn:hover{background:#9A5C06;color:#fff}
+.btn-ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:var(--paper)}
+
+.hero{background:var(--ink);color:var(--paper);padding:60px 0 0}
+.hero h1{color:#fff;max-width:16ch}
+.hero .lede{color:var(--sage);margin:20px 0 0}
+.hero-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:52px;align-items:end;padding-bottom:40px}
+.factlist{font-size:.95rem;line-height:1.85;color:var(--sage);border-top:1px solid rgba(255,255,255,.18);padding-top:16px}
+.factlist b{color:#fff;font-weight:600}
+.factlist .num{font-family:var(--mono);font-size:.9rem}
+
+/* आजको खाली समय */
+.rail{border-top:1px solid rgba(255,255,255,.18);padding:22px 0 30px}
+.rail-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:14px}
+.rail-head .eyebrow{color:var(--sage);margin:0}
+.rail-head .date{font-size:.85rem;color:#fff}
+.slots{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px}
+.slot{
+  font-family:var(--mono);font-size:.92rem;padding:10px 14px;border-radius:2px;
+  white-space:nowrap;border:1px solid rgba(255,255,255,.28);background:transparent;color:var(--paper);
+  cursor:pointer;flex:0 0 auto;transition:background .15s;
+  opacity:0;transform:translateY(6px);animation:rise .4s forwards
+}
+@keyframes rise{to{opacity:1;transform:none}}
+.slot:hover{background:var(--marigold);border-color:var(--marigold);color:#2A1A02}
+.slot.taken{opacity:.32;text-decoration:line-through;cursor:not-allowed}
+.slot.taken:hover{background:transparent;border-color:rgba(255,255,255,.28);color:var(--paper)}
+.rail-note{font-size:.9rem;color:var(--sage);margin:10px 0 0}
+
+section{padding:70px 0}
+.section-head{margin-bottom:32px}
+
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.cell{background:var(--card);padding:26px 22px}
+.cell h3{margin-bottom:6px}
+.cell p{margin:0;font-size:.95rem;color:var(--muted);line-height:1.7}
+
+.docs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.doc{background:var(--card);border:1px solid var(--line);padding:26px}
+.doc h3{font-family:var(--display);font-size:1.42rem;font-weight:400;line-height:1.3}
+.doc .role{font-size:.85rem;color:var(--marigold);margin:8px 0 12px;font-weight:600}
+.doc p{font-size:.95rem;color:var(--muted);line-height:1.75;margin:0}
+.doc dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:.9rem;margin:16px 0 0;border-top:1px solid var(--line);padding-top:14px}
+.doc dt{font-size:.8rem;color:var(--muted);font-weight:600}
+.doc dd{margin:0}
+
+.split{display:grid;grid-template-columns:1fr 1fr;gap:52px}
+table{width:100%;border-collapse:collapse;font-size:.98rem}
+th,td{text-align:left;padding:11px 0;border-bottom:1px solid var(--line)}
+th{font-weight:500;width:46%}
+td{font-family:var(--mono);font-size:.9rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{background:var(--card);border:1px solid var(--line);padding:6px 13px;font-size:.9rem;border-radius:2px}
+
+.booking{background:var(--ink-2);color:var(--paper)}
+.booking h2{color:#fff}
+.booking .lede{color:var(--sage)}
+.form-card{background:var(--card);color:var(--ink);padding:32px;border-radius:2px}
+.field{margin-bottom:18px}
+.field label{display:block;font-size:.93rem;font-weight:600;margin-bottom:6px}
+.field input,.field select,.field textarea{
+  width:100%;padding:12px 13px;border:1px solid var(--line);border-radius:2px;
+  font-family:var(--body);font-size:1rem;background:#FCFDFB;color:var(--ink)
+}
+.field textarea{min-height:88px;resize:vertical}
+.field .hint{font-size:.85rem;color:var(--muted);margin-top:5px;line-height:1.6}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.check{display:flex;gap:10px;align-items:flex-start;font-size:.93rem;margin-bottom:20px;line-height:1.6}
+.check input{margin-top:6px;flex:0 0 auto;width:auto}
+.status{margin-top:16px;font-size:.95rem;padding:14px;border-radius:2px;display:none;line-height:1.7}
+.status.show{display:block}
+.status.ok{background:#E7F0E4;border:1px solid var(--sage)}
+.status.err{background:var(--marigold-soft);border:1px solid var(--marigold)}
+.urgent{background:var(--marigold-soft);border-left:3px solid var(--marigold);padding:14px 16px;font-size:.95rem;color:#4A3406;margin-bottom:24px;line-height:1.7}
+
+footer{background:var(--ink);color:var(--sage);padding:50px 0 110px;font-size:.95rem}
+footer a{color:var(--paper)}
+.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:32px}
+footer h3{color:#fff;font-size:.85rem;letter-spacing:.08em;margin-bottom:12px;font-weight:600}
+footer ul{list-style:none;padding:0;margin:0;line-height:2.1}
+.fineprint{border-top:1px solid rgba(255,255,255,.15);margin-top:36px;padding-top:20px;font-size:.85rem}
+
+.actionbar{position:fixed;bottom:0;left:0;right:0;z-index:50;display:none;background:var(--ink);border-top:1px solid rgba(255,255,255,.15);padding:10px;gap:10px}
+.actionbar a{flex:1;text-align:center;padding:14px;border-radius:2px;text-decoration:none;font-weight:600;font-size:1rem}
+.actionbar .call{background:transparent;color:var(--paper);border:1px solid rgba(255,255,255,.4)}
+.actionbar .book{background:var(--marigold);color:#2A1A02}
+
+:focus-visible{outline:3px solid var(--marigold);outline-offset:2px}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:#fff;color:var(--ink);padding:10px;z-index:99}
+
+@media (max-width:900px){
+  .hero-grid,.split,.docs,.foot-grid,.two{grid-template-columns:1fr;gap:28px}
+  .grid{grid-template-columns:1fr 1fr}
+  .navlinks,.top .tel{display:none}
+  .actionbar{display:flex}
+  section{padding:50px 0}
+  .hero{padding-top:40px}
+  .form-card{padding:22px}
+}
+@media (max-width:520px){ .grid{grid-template-columns:1fr} }
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{animation:none!important;transition:none!important}
+  .slot{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">मुख्य सामग्रीमा जानुहोस्</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="#top">शिशुवा पोलिक्लिनिक<span>सबैका लागि स्वास्थ्य सेवा</span></a>
+    <nav class="navlinks">
+      <a href="#services">सेवाहरू</a>
+      <a href="#doctors">चिकित्सकहरू</a>
+      <a href="#visit">समय र स्थान</a>
+    </nav>
+    <a class="tel" href="tel:061564384">061-564384</a>
+    <a class="btn" href="#book">समय लिनुहोस्</a>
+  </div>
+</header>
+
+<main id="main">
+
+<div class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow" style="color:var(--sage)">पोखरा–३०, शिशुवा</p>
+        <h1>सबैका लागि स्वास्थ्य सेवा।</h1>
+        <p class="lede">जनरल फिजिसियन, बाल रोग विशेषज्ञ र स्त्री तथा प्रसूति रोग विशेषज्ञ — एउटै ठाउँमा। बिहान ७ बजेदेखि बेलुका ८ बजेसम्म खुला, त्यसैले काम अघि वा काम पछि पनि जाँच गराउन मिल्छ।</p>
+      </div>
+      <div class="factlist">
+        <div><b>शिशुवा, पोखरा–३०</b><br>कास्की, नेपाल</div>
+        <div style="margin-top:12px"><b>खुल्ने समय</b><br><span class="num">7:00 — 20:00</span>, हरेक दिन</div>
+        <div style="margin-top:12px"><b>फोन</b><br><a class="num" href="tel:061564384" style="color:#fff">061-564384</a></div>
+      </div>
+    </div>
+
+    <!-- आजको खाली समय -->
+    <div class="rail">
+      <div class="rail-head">
+        <p class="eyebrow">आजको खाली समय</p>
+        <span class="date" id="todayDate"></span>
+      </div>
+      <div class="slots" id="slots" role="group" aria-label="आजको उपलब्ध समयहरू"></div>
+      <p class="rail-note">समय छान्नुहोस् र तलको फारम भर्नुहोस् — हामी फोन गरेर पक्का गर्नेछौं। वा सिधै <a href="tel:061564384" style="color:#fff">061-564384</a> मा फोन गर्नुहोस्।</p>
+    </div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">सेवाहरू</p>
+      <h2>हामी के-के गर्छौं</h2>
+    </div>
+    <div class="grid">
+      <div class="cell"><h3>सामान्य स्वास्थ्य जाँच</h3><p>ज्वरो, रुघाखोकी, पेट दुख्ने, टाउको दुख्ने — दैनिक बिरामीका समस्याहरूको जाँच र उपचार।</p></div>
+      <div class="cell"><h3>आकस्मिक सेवा</h3><p>चोटपटक, घाउ, अचानक बिसन्चो — तुरुन्त हेरिन्छ। गम्भीर अवस्थामा अस्पताल रिफर गरिन्छ।</p></div>
+      <div class="cell"><h3>बाल स्वास्थ्य</h3><p>नवजात शिशुदेखि किशोरसम्मको जाँच, तौल र बढुवा अनुगमन, बालरोगको उपचार।</p></div>
+      <div class="cell"><h3>खोप सेवा</h3><p>बालबालिकाको नियमित खोप तालिका। आउँदा खोप कार्ड लिएर आउनुहोस्।</p></div>
+      <div class="cell"><h3>गर्भवती जाँच</h3><p>गर्भावस्थाको नियमित जाँच, सल्लाह र सुत्केरी अघि–पछिको हेरचाह।</p></div>
+      <div class="cell"><h3>स्त्री रोग</h3><p>महिला स्वास्थ्यसम्बन्धी जाँच, महिनावारीका समस्या र परामर्श।</p></div>
+      <div class="cell"><h3>परिवार नियोजन</h3><p>गोप्य परामर्श र उपलब्ध विधिहरूबारे जानकारी।</p></div>
+      <div class="cell"><h3>दीर्घ रोग नियन्त्रण</h3><p>उच्च रक्तचाप, मधुमेह र दमको नियमित जाँच र औषधि व्यवस्थापन।</p></div>
+      <div class="cell"><h3>घाउ ड्रेसिङ</h3><p>घाउको सफाइ, ड्रेसिङ, टाँका र सानो शल्यक्रिया।</p></div>
+    </div>
+    <p class="lede" style="font-size:.92rem;margin-top:18px">यो सूची सम्पादन गर्नुहोस् — नदिने सेवा हटाउनुहोस्, दिने सेवा थप्नुहोस् (जस्तै: प्रयोगशाला, इसिजी, भिडियो एक्स-रे, फार्मेसी)।</p>
+  </div>
+</section>
+
+<section id="doctors" style="background:#E9EEE5">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">चिकित्सकहरू</p>
+      <h2>तपाईंलाई हेर्ने डाक्टरहरू</h2>
+    </div>
+    <div class="docs">
+      <article class="doc">
+        <h3>डा. प्रकाश भट्टराई</h3>
+        <p class="role">एमडीजिपी तथा आकस्मिक चिकित्सा</p>
+        <p>सामान्य रोगदेखि आकस्मिक अवस्थासम्म — परिवारका सबै उमेरका बिरामी हेर्नुहुन्छ।</p>
+        <dl>
+          <dt>योग्यता</dt><dd>MDGP &amp; ER</dd>
+          <dt>समय</dt><dd>फोन गरी बुझ्नुहोस्</dd>
+        </dl>
+      </article>
+      <article class="doc">
+        <h3>डा. प्रदीप भट्टराई</h3>
+        <p class="role">बाल रोग विशेषज्ञ</p>
+        <p>नवजात शिशु र बालबालिकाको जाँच, खोप र बालरोगको उपचार।</p>
+        <dl>
+          <dt>योग्यता</dt><dd>MD Pediatrics</dd>
+          <dt>समय</dt><dd>फोन गरी बुझ्नुहोस्</dd>
+        </dl>
+      </article>
+      <article class="doc">
+        <h3>डा. विभा महतो</h3>
+        <p class="role">स्त्री तथा प्रसूति रोग विशेषज्ञ</p>
+        <p>गर्भवती जाँच, महिला स्वास्थ्य र प्रसूतिसम्बन्धी परामर्श।</p>
+        <dl>
+          <dt>योग्यता</dt><dd>MD OBG</dd>
+          <dt>समय</dt><dd>फोन गरी बुझ्नुहोस्</dd>
+        </dl>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <p class="eyebrow">खुल्ने समय</p>
+        <h2 style="margin-bottom:22px">हामी कहिले खुला छौं</h2>
+        <table>
+          <tbody>
+            <tr><th>आइतबार</th><td>7:00 – 20:00</td></tr>
+            <tr><th>सोमबार</th><td>7:00 – 20:00</td></tr>
+            <tr><th>मंगलबार</th><td>7:00 – 20:00</td></tr>
+            <tr><th>बुधबार</th><td>7:00 – 20:00</td></tr>
+            <tr><th>बिहीबार</th><td>7:00 – 20:00</td></tr>
+            <tr><th>शुक्रबार</th><td>7:00 – 20:00</td></tr>
+            <tr><th>शनिबार</th><td>7:00 – 20:00</td></tr>
+          </tbody>
+        </table>
+        <p class="lede" style="font-size:.93rem;margin-top:16px">यदि शनिबार वा कुनै दिन बन्द हुन्छ भने यो तालिका सच्याउनुहोस्।</p>
+      </div>
+      <div>
+        <p class="eyebrow">ठेगाना</p>
+        <h2 style="margin-bottom:22px">शिशुवा, पोखरा–३०</h2>
+        <p class="lede" style="font-size:.98rem">कास्की, गण्डकी प्रदेश। बाटो बुझ्न वा समय लिन फोन गर्नुहोस्।</p>
+        <p style="font-family:var(--mono);font-size:.95rem;line-height:2;margin:18px 0">
+          <a href="tel:061564384">061-564384</a><br>
+          <a href="mailto:shishuwapolyclinic@gmail.com">shishuwapolyclinic@gmail.com</a>
+        </p>
+        <a class="btn btn-ghost" href="https://maps.google.com/?q=Shishuwa+Pokhara+30" target="_blank" rel="noopener">म्यापमा हेर्नुहोस्</a>
+
+        <h3 style="margin-top:34px">शुल्क र भुक्तानी</h3>
+        <p class="lede" style="font-size:.95rem">परामर्श शुल्क र स्वीकार्य बीमा यहाँ लेख्नुहोस्।</p>
+        <div class="chips">
+          <span class="chip">नगद</span>
+          <span class="chip">eSewa</span>
+          <span class="chip">Khalti</span>
+          <span class="chip">स्वास्थ्य बीमा</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="booking" id="book">
+  <div class="wrap">
+    <div class="split" style="gap:44px;align-items:start">
+      <div>
+        <p class="eyebrow" style="color:var(--sage)">अपोइन्टमेन्ट</p>
+        <h2>समयको अनुरोध गर्नुहोस्</h2>
+        <p class="lede">फारम पठाउनुहोस् — हामी फोन गरेर समय पक्का गर्नेछौं। फोन नआएसम्म समय बुक भएको मानिँदैन।</p>
+        <p class="lede" style="margin-top:18px">छिटो चाहिएमा सिधै फोन गर्नुहोस्: <a href="tel:061564384" style="color:#fff;font-family:var(--mono)">061-564384</a></p>
+      </div>
+
+      <div class="form-card">
+        <div class="urgent">
+          <strong>आपत्कालीन अवस्थामा यो फारम प्रयोग नगर्नुहोस्।</strong> छाती दुख्ने, सास फेर्न गाह्रो, धेरै रगत बग्ने वा बच्चा नब्युँझिएमा तुरुन्तै <a href="tel:061564384">061-564384</a> मा फोन गर्नुहोस्, वा एम्बुलेन्सका लागि <a href="tel:102">102</a>।
+        </div>
+
+        <form id="bookingForm" novalidate>
+          <div class="field">
+            <label for="name">पूरा नाम</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+          </div>
+
+          <div class="two">
+            <div class="field">
+              <label for="phone">फोन नम्बर</label>
+              <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required>
+              <p class="hint">यही नम्बरमा फोन गर्नेछौं।</p>
+            </div>
+            <div class="field">
+              <label for="age">उमेर <span style="font-weight:400;color:var(--muted)">(वैकल्पिक)</span></label>
+              <input id="age" name="age" type="text" inputmode="numeric">
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="reason">कुन सेवाका लागि?</label>
+            <select id="reason" name="reason" required>
+              <option value="">छान्नुहोस्…</option>
+              <option>सामान्य स्वास्थ्य जाँच</option>
+              <option>बालबालिकाको जाँच</option>
+              <option>खोप</option>
+              <option>गर्भवती जाँच</option>
+              <option>स्त्री रोग / महिला स्वास्थ्य</option>
+              <option>परिवार नियोजन परामर्श</option>
+              <option>दीर्घ रोग जाँच (रक्तचाप, मधुमेह)</option>
+              <option>घाउ ड्रेसिङ</option>
+              <option>रिपोर्ट देखाउन / फलोअप</option>
+              <option>अन्य</option>
+            </select>
+          </div>
+
+          <div class="two">
+            <div class="field">
+              <label for="day">कुन दिन</label>
+              <input id="day" name="day" type="date">
+            </div>
+            <div class="field">
+              <label for="time">कुन समय</label>
+              <select id="time" name="time">
+                <option value="जुनसुकै समय">जुनसुकै समय</option>
+                <option>बिहान</option>
+                <option>दिउँसो</option>
+                <option>बेलुका</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="doctor">कुन डाक्टर</label>
+            <select id="doctor" name="doctor">
+              <option>जो भए पनि हुन्छ</option>
+              <option>डा. प्रकाश भट्टराई</option>
+              <option>डा. प्रदीप भट्टराई</option>
+              <option>डा. विभा महतो</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="notes">समस्या छोटकरीमा <span style="font-weight:400;color:var(--muted)">(वैकल्पिक)</span></label>
+            <textarea id="notes" name="notes" placeholder="एक-दुई वाक्य भए पुग्छ। बाँकी कुरा आउँदा भन्न सक्नुहुन्छ।"></textarea>
+            <p class="hint">गोप्य राख्न चाहनुभएको कुरा यहाँ नलेख्नुहोस् — आउँदा डाक्टरलाई भन्नुहोस्।</p>
+          </div>
+
+          <div class="check">
+            <input id="consent" name="consent" type="checkbox" required>
+            <label for="consent" style="font-weight:400">यस अनुरोधबारे क्लिनिकले मलाई सम्पर्क गर्न सक्छ भन्ने कुरामा म सहमत छु।</label>
+          </div>
+
+          <button class="btn" type="submit" id="submitBtn" style="width:100%;padding:15px">अनुरोध पठाउनुहोस्</button>
+          <div class="status" id="status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>शिशुवा पोलिक्लिनिक</h3>
+        <p style="margin:0">शिशुवा, पोखरा–३०<br>कास्की, नेपाल</p>
+        <p style="font-family:var(--mono);margin-top:12px;font-size:.92rem">
+          <a href="tel:061564384">061-564384</a><br>
+          <a href="mailto:shishuwapolyclinic@gmail.com">shishuwapolyclinic@gmail.com</a>
+        </p>
+      </div>
+      <div>
+        <h3>क्लिनिक</h3>
+        <ul>
+          <li><a href="#services">सेवाहरू</a></li>
+          <li><a href="#doctors">चिकित्सकहरू</a></li>
+          <li><a href="#visit">समय र स्थान</a></li>
+          <li><a href="#book">समय लिनुहोस्</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>आपत्कालीन</h3>
+        <ul>
+          <li>एम्बुलेन्स: <a href="tel:102">102</a></li>
+          <li>प्रहरी: <a href="tel:100">100</a></li>
+          <li>क्लिनिक: <a href="tel:061564384">061-564384</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="fineprint">© <span id="year"></span> शिशुवा पोलिक्लिनिक। यस वेबसाइटमा दिइएको जानकारी सामान्य हो र चिकित्सकको परामर्शको विकल्प होइन।</p>
+  </div>
+</footer>
+
+<div class="actionbar">
+  <a class="call" href="tel:061564384">फोन गर्नुहोस्</a>
+  <a class="book" href="#book">समय लिनुहोस्</a>
+</div>
+
+<script>
+/* ═══════════════════════════════════════════════
+   यो भाग सम्पादन गर्नुहोस्
+   ═══════════════════════════════════════════════ */
+
+// फारम कहाँ पठाउने। Formspree वा Web3Forms को URL यहाँ राख्नुहोस्।
+// खाली छोड्नुभयो भने बिरामीको इमेल एप खुल्छ।
+const FORM_ENDPOINT = "";
+const CLINIC_EMAIL  = "shishuwapolyclinic@gmail.com";
+const CLINIC_PHONE  = "061-564384";
+
+// आजको खाली समय — हरेक बिहान अद्यावधिक गर्नुहोस्।
+// open:true = खाली, open:false = बुक भइसकेको
+const SLOTS = [
+  {t:"07:30", open:true},
+  {t:"08:00", open:false},
+  {t:"09:00", open:true},
+  {t:"10:00", open:true},
+  {t:"11:00", open:false},
+  {t:"12:00", open:true},
+  {t:"14:00", open:true},
+  {t:"15:30", open:false},
+  {t:"16:30", open:true},
+  {t:"18:00", open:true},
+  {t:"19:00", open:true}
+];
+
+/* ═══ तलको भाग सम्पादन गर्नु पर्दैन ═══ */
+
+document.getElementById("year").textContent = new Date().getFullYear();
+try{
+  document.getElementById("todayDate").textContent =
+    new Date().toLocaleDateString("ne-NP",{weekday:"long",day:"numeric",month:"long"});
+}catch(e){
+  document.getElementById("todayDate").textContent = new Date().toLocaleDateString();
+}
+
+const rail = document.getElementById("slots");
+const timeSelect = document.getElementById("time");
+
+SLOTS.forEach((s,i)=>{
+  const b = document.createElement("button");
+  b.type = "button";
+  b.className = "slot" + (s.open ? "" : " taken");
+  b.textContent = s.t;
+  b.style.animationDelay = (i*45) + "ms";
+  if(!s.open){
+    b.disabled = true;
+    b.setAttribute("aria-label", s.t + " — बुक भइसकेको");
+  }else{
+    b.setAttribute("aria-label", s.t + " को लागि अनुरोध गर्नुहोस्");
+    b.addEventListener("click",()=>{
+      const d = new Date();
+      document.getElementById("day").value =
+        d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+      if(![...timeSelect.options].some(o=>o.value===s.t)) timeSelect.add(new Option(s.t, s.t));
+      timeSelect.value = s.t;
+      document.getElementById("book").scrollIntoView({behavior:"smooth"});
+      setTimeout(()=>document.getElementById("name").focus(),450);
+    });
+  }
+  rail.appendChild(b);
+});
+SLOTS.filter(s=>s.open).forEach(s=>timeSelect.add(new Option(s.t + " (आज)", s.t)));
+
+const form = document.getElementById("bookingForm");
+const statusEl = document.getElementById("status");
+const submitBtn = document.getElementById("submitBtn");
+
+function say(msg, kind){
+  statusEl.className = "status show " + kind;
+  statusEl.innerHTML = msg;
+}
+
+form.addEventListener("submit", async e => {
+  e.preventDefault();
+
+  if(!form.checkValidity()){
+    say("कृपया नाम, फोन नम्बर, सेवा छान्नुहोस् र सहमति बाकसमा चिन्ह लगाउनुहोस्।","err");
+    form.reportValidity();
+    return;
+  }
+
+  const d = Object.fromEntries(new FormData(form).entries());
+  const summary =
+    "अपोइन्टमेन्ट अनुरोध\n\n" +
+    "नाम: "    + d.name + "\n" +
+    "फोन: "    + d.phone + "\n" +
+    "उमेर: "   + (d.age || "—") + "\n" +
+    "सेवा: "   + d.reason + "\n" +
+    "समय: "    + (d.day || "जुनसुकै दिन") + " " + (d.time || "") + "\n" +
+    "डाक्टर: " + d.doctor + "\n" +
+    "टिप्पणी: " + (d.notes || "—");
+
+  if(!FORM_ENDPOINT){
+    window.location.href = "mailto:" + CLINIC_EMAIL +
+      "?subject=" + encodeURIComponent("अपोइन्टमेन्ट अनुरोध — " + d.name) +
+      "&body=" + encodeURIComponent(summary);
+    say("तपाईंको इमेल एप खुल्नेछ — त्यहाँबाट पठाउनुहोस्। नखुलेमा " + CLINIC_PHONE + " मा फोन गर्नुहोस्।","ok");
+    return;
+  }
+
+  submitBtn.disabled = true;
+  submitBtn.textContent = "पठाउँदै…";
+  try{
+    const res = await fetch(FORM_ENDPOINT,{
+      method:"POST",
+      headers:{"Content-Type":"application/json","Accept":"application/json"},
+      body: JSON.stringify(d)
+    });
+    if(!res.ok) throw new Error(res.status);
+    form.reset();
+    say("अनुरोध प्राप्त भयो। हामी छिट्टै फोन गरेर समय पक्का गर्नेछौं।","ok");
+  }catch(err){
+    say("पठाउन सकिएन। कृपया " + CLINIC_PHONE + " मा फोन गर्नुहोस्।","err");
+  }finally{
+    submitBtn.disabled = false;
+    submitBtn.textContent = "अनुरोध पठाउनुहोस्";
+  }
+});
+</script>
+</body>
+</html>
